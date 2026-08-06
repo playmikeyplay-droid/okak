@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "spawnvis",
+  "version": "${version}",
+  "name": "SpawnVis",
+  "description": "F3+F6 показывает/скрывает подсветку блоков, где могут заспавниться враждебные мобы",
+  "authors": ["you"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.spawnvis.SpawnVisClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
